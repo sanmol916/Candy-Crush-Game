@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+
+# Dependency / build output (not used, but ignored just in case)
+node_modules/
+dist/
+.cache/
